@@ -2,7 +2,7 @@
 
 # 👋 Hey there, I'm Prathamesh Devrukhakar
 
-### 🚀 Full Stack Developer · MERN & DevOps Enthusiast · MCA @ ZIBACAR
+### 🚀 Full Stack Developer · MERN & DevOps Enthusiast · MCA Graduate @ ZIBACAR
 
 <p>
   <a href="https://www.linkedin.com/in/prathamesh-devrukhakar-8a5023205">
@@ -27,10 +27,10 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Pursuing **MCA @ ZIBACAR**
-- 🌱 Currently deep-diving into **DevOps, Cloud & Scalable Architectures**
+- 🎓 **MCA Graduate @ ZIBACAR**
+- 🌱 Currently deep-diving into **DevOps, Cloud, AI/LLM Systems & Scalable Architectures**
 - 🔨 Building: **ZealTestHub · TechMantra 2K25 · ClinixPay · Savruda Innovation · Brotein Bistro**
-- 💡 Passionate about **Web Apps, Dashboards, Analytics & Real-World Problem Solving**
+- 💡 Passionate about **Web Apps, Dashboards, Analytics, AI-Powered Systems & Real-World Problem Solving**
 - 🤝 Open to **collaborations, freelance & open-source contributions**
 
 ---
@@ -78,6 +78,7 @@
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 
 ### 🗄️ Databases
@@ -86,12 +87,21 @@
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### 🛠️ DevOps & Tools
+### 🤖 AI / LLM
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-412991?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logo=databricks&logoColor=white)
+![AI Orchestration](https://img.shields.io/badge/AI%20Orchestrator-6E56CF?style=for-the-badge&logo=apacheairflow&logoColor=white)
+
+### 🛠️ DevOps & Cloud
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Azure%20Portal-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure VM](https://img.shields.io/badge/Azure%20VM-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7)
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
 
@@ -101,12 +111,12 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Im-prathamesh-dev&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Im-prathamesh-dev&theme=tokyonight&hide_border=true&layout=compact" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=im-prathamesh-dev&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=im-prathamesh-dev&theme=tokyonight&hide_border=true&layout=compact" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Im-prathamesh-dev&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=im-prathamesh-dev&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -116,7 +126,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Im-prathamesh-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=4" />
+<img src="https://github-profile-trophy.vercel.app/?username=im-prathamesh-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=2&column=4" />
 
 </div>
 
@@ -126,7 +136,7 @@
 
 <div align="center">
 
-<img src="https://github-contributor-stats.vercel.app/api?username=Im-prathamesh-dev&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" />
+<img src="https://github-contributor-stats.vercel.app/api?username=im-prathamesh-dev&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" />
 
 </div>
 
