@@ -19,7 +19,7 @@
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Im-prathamesh-dev&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=im-prathamesh-dev&color=blueviolet&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
@@ -111,8 +111,8 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/api?username=im-prathamesh-dev&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/api/top-langs/?username=im-prathamesh-dev&theme=tokyonight&hide_border=true&layout=compact" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=im-prathamesh-dev&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=im-prathamesh-dev&theme=tokyonight&hide_border=true&layout=compact" />
 
 <br/>
 
