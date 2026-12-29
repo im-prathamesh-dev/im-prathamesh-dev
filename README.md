@@ -40,8 +40,8 @@
 
 <div align="center">
 
-<img width="936" height="1300" alt="swoc-season7-badge-im-prathamesh-dev" src="https://github.com/user-attachments/assets/e125aaef-0c49-4235-be7b-4430054532a6" />
-  ### 🏅 SWOC Season 7 Contributor
+<img width="350" height="350" alt="swoc-season7-badge-im-prathamesh-dev" src="https://github.com/user-attachments/assets/e125aaef-0c49-4235-be7b-4430054532a6" />
+### 🏅 SWOC Season 7 Contributor
 
   Proud to be contributing to Open Source through Social Winter of Code!
 
